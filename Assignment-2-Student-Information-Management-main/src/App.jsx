@@ -7,11 +7,11 @@ import "./App.css";
 function App() {
   const [students, setStudents] = useState([
     {
-      name: "Rupam Saha",
+      name: "Arin Chakraborty",
       roll: "BCA2026001",
       department: "Computer Applications",
       semester: "4th",
-      cgpa: 8.7,
+      cgpa: 7.55,
       photo: "https://i.pravatar.cc/150?img=12"
     },
     {
